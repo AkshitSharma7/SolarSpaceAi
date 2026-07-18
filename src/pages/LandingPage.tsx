@@ -58,7 +58,7 @@ const LandingPage: React.FC = () => {
           variants={containerVariants}
         >
           <motion.h1 
-            className="text-5xl md:text-7xl font-extrabold tracking-tight mb-6"
+            className="text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tight mb-6 leading-tight"
             variants={itemVariants}
           >
             Harness the Power of the <span className="text-solar-500">Sun</span>
@@ -70,7 +70,7 @@ const LandingPage: React.FC = () => {
             Instantly evaluate solar potential for any location on Earth. Get expert sizing, financial forecasts, and AI-generated PDF reports in seconds.
           </motion.p>
           <motion.div variants={itemVariants}>
-            <Button to="/location" size="lg" className="shadow-lg shadow-solar-500/20 group">
+            <Button to="/location" size="lg" className="w-full sm:w-auto shadow-lg shadow-solar-500/20 group">
               Start Your Analysis
               <BarChart className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>

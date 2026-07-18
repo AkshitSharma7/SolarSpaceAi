@@ -40,13 +40,13 @@ const DashboardPage: React.FC = () => {
     <div className="p-4 sm:p-8 max-w-7xl mx-auto space-y-8">
       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
         <div>
-          <h2 className="text-3xl font-bold mb-1">Solar Suitability Dashboard</h2>
-          <p className="text-gray-400">Showing data for: <span className="text-white font-medium">{location.displayName}</span></p>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-1">Solar Suitability Dashboard</h2>
+          <p className="text-gray-400 text-sm sm:text-base">Showing data for: <span className="text-white font-medium">{location.displayName}</span></p>
         </div>
-        <div className="flex items-center space-x-4">
-          <Link to="/settings" className="text-gray-400 hover:text-white transition-colors">Settings</Link>
-          <Link to="/report">
-            <Button variant="primary">
+        <div className="w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center space-y-3 sm:space-y-0 sm:space-x-4 mt-4 sm:mt-0">
+          <Link to="/settings" className="text-center bg-gray-800 sm:bg-transparent py-2 sm:py-0 rounded-lg sm:rounded-none text-gray-300 sm:text-gray-400 hover:text-white transition-colors">Settings</Link>
+          <Link to="/report" className="w-full sm:w-auto">
+            <Button variant="primary" className="w-full">
               Generate Report
             </Button>
           </Link>
@@ -84,7 +84,7 @@ const DashboardPage: React.FC = () => {
       </div>
 
       {/* Climate KPIs */}
-      <div className="grid grid-cols-2 lg:grid-cols-5 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
         <KpiCard 
           title="Suitability Score" 
           value={data.solarSuitabilityScore.toFixed(0)}

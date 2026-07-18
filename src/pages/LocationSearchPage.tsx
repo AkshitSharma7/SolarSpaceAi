@@ -117,7 +117,7 @@ const LocationSearchPage: React.FC = () => {
                 {isReversing ? (
                   <p className="text-white animate-pulse">Resolving location name...</p>
                 ) : location ? (
-                  <p className="text-white font-semibold truncate max-w-md" title={location.displayName}>
+                  <p className="text-white font-semibold break-words max-w-[200px] sm:max-w-md text-sm sm:text-base" title={location.displayName}>
                     {location.displayName}
                   </p>
                 ) : (
@@ -147,14 +147,14 @@ const LocationSearchPage: React.FC = () => {
         </div>
 
         {/* Footer Actions */}
-        <div className="flex justify-between items-center px-2">
-          <Button variant="secondary" onClick={() => navigate('/')}>
+        <div className="flex flex-col sm:flex-row justify-between items-stretch sm:items-center px-2 space-y-4 sm:space-y-0">
+          <Button variant="secondary" onClick={() => navigate('/')} className="w-full sm:w-auto">
             Back
           </Button>
           <Button 
             onClick={() => navigate('/dashboard')} 
             disabled={!location}
-            className={!location ? "opacity-50 cursor-not-allowed" : ""}
+            className={`w-full sm:w-auto ${!location ? "opacity-50 cursor-not-allowed" : ""}`}
           >
             Next: Dashboard
           </Button>

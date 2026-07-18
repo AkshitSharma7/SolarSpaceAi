@@ -40,10 +40,10 @@ const SettingsPage: React.FC = () => {
         
         {/* Header */}
         <div className="flex items-center space-x-4">
-          <Link to="/dashboard" className="p-2 bg-gray-800 hover:bg-gray-700 rounded-lg transition-colors text-white">
+          <Link to="/dashboard" className="p-2 bg-gray-800 hover:bg-gray-700 rounded-lg transition-colors text-white shrink-0">
             <ArrowLeft className="w-5 h-5" />
           </Link>
-          <h2 className="text-3xl font-bold text-white">System Settings</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold text-white">System Settings</h2>
         </div>
         
         {/* Settings Form */}
@@ -145,13 +145,13 @@ const SettingsPage: React.FC = () => {
           </div>
 
           {/* Action Buttons */}
-          <div className="flex justify-end items-center pt-6 border-t border-gray-800 space-x-4">
-            <Button variant="outline" onClick={handleReset} className="border-gray-600 text-gray-400 hover:text-white hover:bg-gray-700">
-              <RotateCcw className="w-4 h-4 mr-2" />
+          <div className="flex flex-col-reverse sm:flex-row justify-end items-stretch sm:items-center pt-6 border-t border-gray-800 gap-3 sm:gap-4 sm:space-x-0">
+            <Button variant="outline" onClick={handleReset} className="border-gray-600 text-gray-400 hover:text-white hover:bg-gray-700 w-full sm:w-auto mt-3 sm:mt-0">
+              <RotateCcw className="w-4 h-4 mr-2 shrink-0" />
               Reset Defaults
             </Button>
-            <Button onClick={handleSave}>
-              <Save className="w-4 h-4 mr-2" />
+            <Button onClick={handleSave} className="w-full sm:w-auto">
+              <Save className="w-4 h-4 mr-2 shrink-0" />
               Save Settings
             </Button>
           </div>

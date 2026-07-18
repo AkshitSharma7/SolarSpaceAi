@@ -38,25 +38,25 @@ const ReportPage: React.FC = () => {
       <div className="max-w-4xl mx-auto space-y-6">
         
         {/* Header */}
-        <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+        <div className="flex flex-col sm:flex-row justify-between items-stretch sm:items-center gap-4">
           <div className="flex items-center space-x-4">
             <Link to="/dashboard" className="p-2 bg-gray-800 hover:bg-gray-700 rounded-lg transition-colors text-white">
               <ArrowLeft className="w-5 h-5" />
             </Link>
-            <h2 className="text-3xl font-bold text-white">AI Feasibility Report</h2>
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">AI Feasibility Report</h2>
           </div>
-          <Button variant="primary" onClick={handleDownload}>
+          <Button variant="primary" onClick={handleDownload} className="w-full sm:w-auto">
             <Download className="w-4 h-4 mr-2" />
             Download PDF
           </Button>
         </div>
         
         {/* Report Preview */}
-        <div className="bg-white text-black p-8 sm:p-12 rounded-lg shadow-2xl space-y-10 font-serif leading-relaxed">
+        <div className="bg-white text-black p-5 sm:p-12 rounded-lg shadow-2xl space-y-10 font-serif leading-relaxed overflow-hidden">
           
           {/* Section 1: Title */}
           <div className="text-center space-y-2 border-b border-gray-300 pb-10">
-            <h1 className="text-4xl font-bold">SolarSpace AI Feasibility Report</h1>
+            <h1 className="text-2xl sm:text-4xl font-bold break-words">SolarSpace AI Feasibility Report</h1>
             <p className="text-xl text-gray-600">Location: {location.displayName}</p>
             <p className="text-gray-500">Date: {new Date().toLocaleDateString()}</p>
           </div>
@@ -111,8 +111,8 @@ const ReportPage: React.FC = () => {
 
           {/* Section 5: Generation Forecast */}
           <section>
-            <h2 className="text-2xl font-bold mb-4 border-b border-gray-200 pb-2">Generation Forecast (kWh)</h2>
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
+            <h2 className="text-xl sm:text-2xl font-bold mb-4 border-b border-gray-200 pb-2">Generation Forecast (kWh)</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               {Object.keys(calculations.monthlyGeneration).sort().map(month => (
                 <div key={month} className="bg-gray-50 p-3 rounded border border-gray-200">
                   <span className="font-semibold">{month}:</span> {Math.round(calculations.monthlyGeneration[month]).toLocaleString()}
