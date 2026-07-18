@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-solar-50: #fefce8;
+  --color-solar-100: #fef9c3;
+  --color-solar-400: #facc15;
+  --color-solar-500: #eab308;
+  --color-solar-600: #ca8a04;
+}
+
+body {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #111111;
+}
